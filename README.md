@@ -149,4 +149,4 @@ docker compose up --build
 ---
 
 ## Team
-Built by **Sai Shivansh Singh** and **Anish Koppu**.
+Built by **Sai Shivansh Singh**.
