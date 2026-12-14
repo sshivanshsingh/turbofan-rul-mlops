@@ -1,0 +1,4 @@
+templates/** linguist-detectable=true linguist-vendored=false
+static/** linguist-detectable=true linguist-vendored=false
+*.html linguist-detectable=true
+*.css linguist-detectable=true
