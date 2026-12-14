@@ -1,0 +1,11 @@
+pandas
+numpy<2
+scikit-learn
+xgboost
+fastapi
+uvicorn
+python-multipart
+jinja2
+dill
+prometheus-client
+evidently==0.4.30

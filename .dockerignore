@@ -1,0 +1,9 @@
+.git
+Data
+logs
+reports
+predictions
+evaluation_plots
+nasa-cmaps.zip
+__pycache__
+*.pyc
